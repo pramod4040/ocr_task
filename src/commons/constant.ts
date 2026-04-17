@@ -1,0 +1,6 @@
+export const CONSTANT = {
+    'PENDING': 'PENDING',
+    'COMPLETED': 'COMPLETED',
+    'PROCESSING': 'PROCESSING',
+    'FAILED': 'FAILED'
+}
